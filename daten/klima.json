@@ -1,0 +1,12 @@
+{
+  "_hinweis": "RICHTWERTE zum Lernen, NICHT normativ. Für echte Projekte Werte aus SIA 2028 / SIA 384.201 verwenden.",
+  "zuerich":   {"name": "Zürich",     "norm_aussentemperatur_c": -8,  "heizgradtage_kd": 3400},
+  "basel":     {"name": "Basel",      "norm_aussentemperatur_c": -7,  "heizgradtage_kd": 3200},
+  "bern":      {"name": "Bern",       "norm_aussentemperatur_c": -9,  "heizgradtage_kd": 3600},
+  "luzern":    {"name": "Luzern",     "norm_aussentemperatur_c": -8,  "heizgradtage_kd": 3400},
+  "st_gallen": {"name": "St. Gallen", "norm_aussentemperatur_c": -10, "heizgradtage_kd": 3900},
+  "genf":      {"name": "Genf",       "norm_aussentemperatur_c": -6,  "heizgradtage_kd": 3000},
+  "lugano":    {"name": "Lugano",     "norm_aussentemperatur_c": -3,  "heizgradtage_kd": 2500},
+  "chur":      {"name": "Chur",       "norm_aussentemperatur_c": -10, "heizgradtage_kd": 3700},
+  "davos":     {"name": "Davos",      "norm_aussentemperatur_c": -18, "heizgradtage_kd": 5800}
+}

@@ -1,0 +1,19 @@
+{
+  "_hinweis": "Wärmeleitfähigkeit λ in W/(m·K). Richtwerte – im Projekt Herstellerangaben verwenden.",
+  "beton_armiert": 2.3,
+  "backstein_mauerwerk": 0.44,
+  "kalksandstein": 0.99,
+  "porenbeton": 0.12,
+  "kalkzementputz": 0.87,
+  "gipsputz": 0.40,
+  "gipskarton": 0.25,
+  "mineralwolle": 0.035,
+  "glaswolle": 0.032,
+  "steinwolle": 0.036,
+  "eps": 0.032,
+  "xps": 0.035,
+  "pur_pir": 0.024,
+  "holzfaserdaemmung": 0.040,
+  "holz_nadelholz": 0.13,
+  "zementestrich": 1.4
+}
