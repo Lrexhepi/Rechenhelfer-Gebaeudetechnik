@@ -69,10 +69,3 @@ def kanal_dimensionierung(volumenstrom_m3_h, geschwindigkeit_m_s=3.0):
         "d_gewaehlt_mm": d_gewaehlt_mm,
         "v_tatsaechlich_m_s": round(v_tatsaechlich, 2),
     }
-EOF
-
-# Test
-python3 -c "
-from werkzeuge.lueftung import luftmenge_co2, kanal_dimensionierung
-print(luftmenge_co2(4))
-print(kanal_dimensionierung(124.1))"
